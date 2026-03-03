@@ -1,0 +1,3 @@
+[submodule "cann-hccl"]
+	path = cann-hccl
+	url = https://gitee.com/ascend/cann-hccl.git
